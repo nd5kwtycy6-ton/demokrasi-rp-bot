@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DEMOKRASİ RP BOT</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080b12;
+  color: white;
+}
+
+.hero {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px;
+  background: radial-gradient(circle at center, #263653, #080b12 65%);
+}
+
+.content {
+  max-width: 850px;
+}
+
+.logo {
+  width: 120px;
+  height: 120px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 60px;
+  border-radius: 50%;
+  background: #111827;
+  border: 2px solid #5865f2;
+  box-shadow: 0 0 45px #5865f2;
+}
+
+h1 {
+  margin-top: 30px;
+  font-size: 48px;
+  letter-spacing: 2px;
+}
+
+.hero p {
+  color: #b8c0ce;
+  font-size: 19px;
+  line-height: 1.6;
+  margin: 25px auto 35px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 14px 22px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.invite {
+  background: #5865f2;
+  color: white;
+}
+
+.other {
+  background: #171d29;
+  color: white;
+  border: 1px solid #30394a;
+}
+
+section {
+  padding: 75px 25px;
+  text-align: center;
+}
+
+#features {
+  background: #0d111a;
+}
+
+h2 {
+  font-size: 34px;
+  margin-bottom: 40px;
+}
+
+.cards {
+  max-width: 1000px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #151b27;
+  padding: 30px 20px;
+  border-radius: 16px;
+  border: 1px solid #252e3e;
+}
+
+.icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #aeb7c5;
+  line-height: 1.5;
+}
+
+.panel {
+  background: #080b12;
+}
+
+.panel-description {
+  color: #9da7b7;
+  margin-top: -25px;
+  margin-bottom: 35px;
+}
+
+.settings {
+  max-width: 700px;
+  margin: auto;
+  padding: 30px;
+  background: #151b27;
+  border-radius: 16px;
+  border: 1px solid #252e3e;
+  text-align: left;
+}
+
+.setting {
+  margin-bottom: 20px;
+}
+
+.setting label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.setting input,
+.setting select,
+.setting textarea {
+  width: 100%;
+  padding: 13px;
+  border-radius: 8px;
+  border: 1px solid #30394a;
+  background: #0d111a;
+  color: white;
+}
+
+.setting textarea {
+  min-height: 120px;
+}
+
+.save {
+  width: 100%;
+  padding: 14px;
+  border: 0;
+  border-radius: 9px;
+  background: #5865f2;
+  color: white;
+  font-weight: bold;
+}
+
+.delete {
+  background: #b52b2b;
+  margin-top: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #7e8999;
+  background: #080b12;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 32px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+  <div class="content">
+
+    <div class="logo">🌍</div>
+
+    <h1>DEMOKRASİ RP BOT</h1>
+
+    <p>
+      Discord sunucularınız için gelişmiş
+      ekonomi, ülke ve sunucu yönetim sistemleri.
+    </p>
+
+    <div class="buttons">
+
+      <a
+        class="btn invite"
+        href="https://discord.com/oauth2/authorize?client_id=1537074087363354724&permissions=8&scope=bot%20applications.commands">
+        🤖 Botu Davet Et
+      </a>
+
+      <a class="btn other" href="#features">
+        📖 Özellikler
+      </a>
+
+      <a class="btn other" href="#ticket">
+        🎫 Ticket
+      </a>
+
+      <a class="btn other" href="#errors">
+        ⚠️ Hata Mesajları
+      </a>
+
+      <a class="btn other" href="#triggers">
+        ⚡ Tetikleyiciler
+      </a>
+
+    </div>
+  </div>
+</div>
+
+
+<section id="features">
+
+<h2>⚡ Bot Özellikleri</h2>
+
+<div class="cards">
+
+<div class="card">
+<div class="icon">🌍</div>
+<h3>Ülke Sistemi</h3>
+<p>Ülkeleri oluştur ve yönet.</p>
+</div>
+
+<div class="card">
+<div class="icon">💰</div>
+<h3>Ekonomi</h3>
+<p>Para ve uluslararası ekonomi sistemi.</p>
+</div>
+
+<div class="card">
+<div class="icon">⚔️</div>
+<h3>Savaş Sistemi</h3>
+<p>Ülkeler arasında savaş sistemi.</p>
+</div>
+
+<div class="card">
+<div class="icon">🛡️</div>
+<h3>Sunucu Yönetimi</h3>
+<p>Sunucu yönetim araçları ve sistemleri.</p>
+</div>
+
+</div>
+</section>
+
+
+<section id="ticket" class="panel">
+
+<h2>🎫 Ticket Yönetimi</h2>
+
+<p class="panel-description">
+Ticket sistemini düzenle.
+</p>
+
+<div class="settings">
+
+<div class="setting">
+<label>Ticket Sistemi</label>
+<select>
+<option>Açık</option>
+<option>Kapalı</option>
+</select>
+</div>
+
+<div class="setting">
+<label>Yetkili Rolü</label>
+<input type="text" placeholder="Rol ID">
+</div>
+
+<div class="setting">
+<label>Ticket Kategorisi</label>
+<input type="text" placeholder="Kategori ID">
+</div>
+
+<div class="setting">
+<label>Ticket Kanalı</label>
+<input type="text" placeholder="Kanal ID">
+</div>
+
+<div class="setting">
+<label>Ticket Mesajı</label>
+<textarea placeholder="Ticket panelindeki mesaj..."></textarea>
+</div>
+
+<button class="save">
+💾 Ticket Ayarlarını Kaydet
+</button>
+
+</div>
+</section>
+
+
+<section id="errors" class="panel">
+
+<h2>⚠️ Hata Mesajları</h2>
+
+<p class="panel-description">
+Botun hata mesajlarını düzenle.
+</p>
+
+<div class="settings">
+
+<div class="setting">
+<label>Yetki Hatası</label>
+<textarea>❌ Bu komutu kullanmak için yetkiniz yok.</textarea>
+</div>
+
+<div class="setting">
+<label>Eksik Bilgi</label>
+<textarea>❌ Gerekli bilgileri eksik girdiniz.</textarea>
+</div>
+
+<div class="setting">
+<label>Bot Hatası</label>
+<textarea>❌ Bir hata oluştu.</textarea>
+</div>
+
+<div class="setting">
+<label>Cooldown</label>
+<textarea>⏳ Bu komutu tekrar kullanmadan önce bekleyin.</textarea>
+</div>
+
+<button class="save">
+💾 Hata Mesajlarını Kaydet
+</button>
+
+</div>
+</section>
+
+
+<section id="triggers" class="panel">
+
+<h2>⚡ Tetikleyiciler</h2>
+
+<p class="panel-description">
+Belirli kelimelere otomatik cevaplar oluştur.
+</p>
+
+<div class="settings">
+
+<div class="setting">
+<label>Tetikleyici</label>
+<input type="text" placeholder="Örneğin: merhaba">
+</div>
+
+<div class="setting">
+<label>Bot Cevabı</label>
+<textarea placeholder="Bot ne cevap versin?"></textarea>
+</div>
+
+<div class="setting">
+<label>Durum</label>
+<select>
+<option>Aktif</option>
+<option>Devre Dışı</option>
+</select>
+</div>
+
+<button class="save">
+💾 Tetikleyiciyi Kaydet
+</button>
+
+<button class="save delete">
+🗑️ Tetikleyiciyi Sil
+</button>
+
+</div>
+</section>
+
+
+<footer>
+🌍 DEMOKRASİ RP BOT
+<br>
+Discord sunucunuzu daha kolay yönetin.
+</footer>
+
+</body>
+</html>
