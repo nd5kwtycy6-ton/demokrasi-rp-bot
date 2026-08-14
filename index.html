@@ -6,251 +6,259 @@
 <title>DEMOKRASİ RP BOT</title>
 
 <style>
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+
+body{
+font-family:Arial,sans-serif;
+background:#080b12;
+color:#fff;
 }
 
-html {
-  scroll-behavior: smooth;
+.hero{
+min-height:650px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:30px;
+background:radial-gradient(circle,#263653,#080b12 70%);
 }
 
-body {
-  font-family: Arial, sans-serif;
-  background: #080b12;
-  color: white;
+.content{max-width:900px}
+
+.logo{
+width:120px;
+height:120px;
+margin:auto;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:60px;
+background:#111827;
+border:2px solid #5865f2;
+box-shadow:0 0 40px #5865f2;
 }
 
-.hero {
-  min-height: 650px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 30px;
-  background: radial-gradient(circle at center, #263653, #080b12 65%);
+h1{
+font-size:46px;
+margin-top:30px;
 }
 
-.content {
-  max-width: 850px;
+.hero p{
+color:#b8c0ce;
+font-size:18px;
+line-height:1.6;
+margin:20px 0 30px;
 }
 
-.logo {
-  width: 120px;
-  height: 120px;
-  margin: auto;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 60px;
-  border-radius: 50%;
-  background: #111827;
-  border: 2px solid #5865f2;
-  box-shadow: 0 0 45px #5865f2;
+.buttons{
+display:flex;
+justify-content:center;
+gap:12px;
+flex-wrap:wrap;
 }
 
-h1 {
-  margin-top: 30px;
-  font-size: 48px;
-  letter-spacing: 2px;
+.btn{
+display:inline-block;
+padding:14px 20px;
+border-radius:10px;
+text-decoration:none;
+font-weight:bold;
+cursor:pointer;
+border:0;
+font-size:15px;
 }
 
-.hero p {
-  color: #b8c0ce;
-  font-size: 19px;
-  line-height: 1.6;
-  margin: 25px auto 35px;
+.discord{
+background:#5865f2;
+color:white;
 }
 
-.buttons {
-  display: flex;
-  justify-content: center;
-  gap: 12px;
-  flex-wrap: wrap;
+.normal{
+background:#171d29;
+color:white;
+border:1px solid #30394a;
 }
 
-.btn {
-  padding: 14px 22px;
-  border-radius: 10px;
-  text-decoration: none;
-  font-weight: bold;
-  display: inline-block;
+section{
+padding:70px 25px;
+text-align:center;
 }
 
-.invite {
-  background: #5865f2;
-  color: white;
+.features{
+background:#0d111a;
 }
 
-.other {
-  background: #171d29;
-  color: white;
-  border: 1px solid #30394a;
+h2{
+font-size:32px;
+margin-bottom:35px;
 }
 
-section {
-  padding: 75px 25px;
-  text-align: center;
+.cards{
+max-width:1000px;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+gap:20px;
 }
 
-#features {
-  background: #0d111a;
+.card{
+background:#151b27;
+padding:30px 20px;
+border-radius:15px;
+border:1px solid #252e3e;
 }
 
-h2 {
-  font-size: 34px;
-  margin-bottom: 40px;
+.icon{
+font-size:42px;
+margin-bottom:15px;
 }
 
-.cards {
-  max-width: 1000px;
-  margin: auto;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-  gap: 20px;
+.card p{
+color:#aeb7c5;
+margin-top:10px;
+line-height:1.5;
 }
 
-.card {
-  background: #151b27;
-  padding: 30px 20px;
-  border-radius: 16px;
-  border: 1px solid #252e3e;
+.panel{
+background:#080b12;
 }
 
-.icon {
-  font-size: 45px;
-  margin-bottom: 15px;
+.settings{
+max-width:700px;
+margin:auto;
+padding:30px;
+background:#151b27;
+border-radius:15px;
+border:1px solid #252e3e;
+text-align:left;
 }
 
-.card h3 {
-  margin-bottom: 12px;
+.setting{
+margin-bottom:20px;
 }
 
-.card p {
-  color: #aeb7c5;
-  line-height: 1.5;
+.setting label{
+display:block;
+margin-bottom:8px;
+font-weight:bold;
 }
 
-.panel {
-  background: #080b12;
+input,select,textarea{
+width:100%;
+padding:13px;
+background:#0d111a;
+border:1px solid #30394a;
+border-radius:8px;
+color:white;
 }
 
-.panel-description {
-  color: #9da7b7;
-  margin-top: -25px;
-  margin-bottom: 35px;
+textarea{
+min-height:110px;
+resize:vertical;
 }
 
-.settings {
-  max-width: 700px;
-  margin: auto;
-  padding: 30px;
-  background: #151b27;
-  border-radius: 16px;
-  border: 1px solid #252e3e;
-  text-align: left;
+.save{
+width:100%;
+padding:14px;
+border:0;
+border-radius:9px;
+background:#5865f2;
+color:white;
+font-weight:bold;
+cursor:pointer;
 }
 
-.setting {
-  margin-bottom: 20px;
+.trigger{
+margin-top:15px;
+padding:15px;
+background:#0d111a;
+border:1px solid #30394a;
+border-radius:10px;
+display:flex;
+justify-content:space-between;
+align-items:center;
 }
 
-.setting label {
-  display: block;
-  margin-bottom: 8px;
-  font-weight: bold;
+.delete{
+background:#b52b2b;
+color:white;
+border:0;
+padding:8px 12px;
+border-radius:7px;
 }
 
-.setting input,
-.setting select,
-.setting textarea {
-  width: 100%;
-  padding: 13px;
-  border-radius: 8px;
-  border: 1px solid #30394a;
-  background: #0d111a;
-  color: white;
+.notice{
+display:none;
+max-width:700px;
+margin:15px auto;
+padding:12px;
+background:#193020;
+border:1px solid #3c7c4d;
+border-radius:8px;
 }
 
-.setting textarea {
-  min-height: 120px;
+footer{
+padding:30px;
+text-align:center;
+color:#7e8999;
 }
 
-.save {
-  width: 100%;
-  padding: 14px;
-  border: 0;
-  border-radius: 9px;
-  background: #5865f2;
-  color: white;
-  font-weight: bold;
-}
-
-.delete {
-  background: #b52b2b;
-  margin-top: 10px;
-}
-
-footer {
-  text-align: center;
-  padding: 30px;
-  color: #7e8999;
-  background: #080b12;
-}
-
-@media (max-width: 600px) {
-  h1 {
-    font-size: 32px;
-  }
+@media(max-width:600px){
+h1{font-size:32px}
 }
 </style>
 </head>
 
 <body>
 
-<div class="hero">
-  <div class="content">
+<section class="hero">
 
-    <div class="logo">🌍</div>
+<div class="content">
 
-    <h1>DEMOKRASİ RP BOT</h1>
+<div class="logo">🌍</div>
 
-    <p>
-      Discord sunucularınız için gelişmiş
-      ekonomi, ülke ve sunucu yönetim sistemleri.
-    </p>
+<h1>DEMOKRASİ RP BOT</h1>
 
-    <div class="buttons">
+<p>
+Discord sunucularınız için gelişmiş ekonomi,
+ülke, savaş ve sunucu yönetim sistemleri.
+</p>
 
-      <a
-        class="btn invite"
-        href="https://discord.com/oauth2/authorize?client_id=1537074087363354724&permissions=8&scope=bot%20applications.commands">
-        🤖 Botu Davet Et
-      </a>
+<div class="buttons">
 
-      <a class="btn other" href="#features">
-        📖 Özellikler
-      </a>
+<a
+class="btn discord"
+target="_blank"
+href="https://discord.com/oauth2/authorize?client_id=1537074087363354724&response_type=code&redirect_uri=https%3A%2F%2Fblack-ashlee-53.tiiny.site%2F&scope=identify+guilds">
+🔐 Discord ile Giriş Yap
+</a>
 
-      <a class="btn other" href="#ticket">
-        🎫 Ticket
-      </a>
+<a
+class="btn normal"
+target="_blank"
+href="https://discord.com/oauth2/authorize?client_id=1537074087363354724&permissions=8&scope=bot%20applications.commands">
+🤖 Botu Davet Et
+</a>
 
-      <a class="btn other" href="#errors">
-        ⚠️ Hata Mesajları
-      </a>
+<a class="btn normal" href="#features">📖 Özellikler</a>
 
-      <a class="btn other" href="#triggers">
-        ⚡ Tetikleyiciler
-      </a>
+<a class="btn normal" href="#ticket">🎫 Ticket</a>
 
-    </div>
-  </div>
+<a class="btn normal" href="#errors">⚠️ Hata Mesajları</a>
+
+<a class="btn normal" href="#triggers">⚡ Tetikleyiciler</a>
+
 </div>
 
+</div>
 
-<section id="features">
+</section>
+
+
+<section id="features" class="features">
 
 <h2>⚡ Bot Özellikleri</h2>
 
@@ -265,7 +273,7 @@ footer {
 <div class="card">
 <div class="icon">💰</div>
 <h3>Ekonomi</h3>
-<p>Para ve uluslararası ekonomi sistemi.</p>
+<p>Uluslararası para sistemi.</p>
 </div>
 
 <div class="card">
@@ -277,10 +285,11 @@ footer {
 <div class="card">
 <div class="icon">🛡️</div>
 <h3>Sunucu Yönetimi</h3>
-<p>Sunucu yönetim araçları ve sistemleri.</p>
+<p>Sunucu yönetim araçları.</p>
 </div>
 
 </div>
+
 </section>
 
 
@@ -288,15 +297,15 @@ footer {
 
 <h2>🎫 Ticket Yönetimi</h2>
 
-<p class="panel-description">
-Ticket sistemini düzenle.
-</p>
+<div id="ticketNotice" class="notice">
+✅ Ticket ayarları kaydedildi.
+</div>
 
 <div class="settings">
 
 <div class="setting">
 <label>Ticket Sistemi</label>
-<select>
+<select id="ticketStatus">
 <option>Açık</option>
 <option>Kapalı</option>
 </select>
@@ -304,29 +313,31 @@ Ticket sistemini düzenle.
 
 <div class="setting">
 <label>Yetkili Rolü</label>
-<input type="text" placeholder="Rol ID">
+<input id="ticketRole" placeholder="Rol ID">
 </div>
 
 <div class="setting">
 <label>Ticket Kategorisi</label>
-<input type="text" placeholder="Kategori ID">
+<input id="ticketCategory" placeholder="Kategori ID">
 </div>
 
 <div class="setting">
 <label>Ticket Kanalı</label>
-<input type="text" placeholder="Kanal ID">
+<input id="ticketChannel" placeholder="Kanal ID">
 </div>
 
 <div class="setting">
 <label>Ticket Mesajı</label>
-<textarea placeholder="Ticket panelindeki mesaj..."></textarea>
+<textarea id="ticketMessage"
+placeholder="Ticket mesajı..."></textarea>
 </div>
 
-<button class="save">
-💾 Ticket Ayarlarını Kaydet
+<button class="save" onclick="saveTicket()">
+💾 Kaydet
 </button>
 
 </div>
+
 </section>
 
 
@@ -334,37 +345,39 @@ Ticket sistemini düzenle.
 
 <h2>⚠️ Hata Mesajları</h2>
 
-<p class="panel-description">
-Botun hata mesajlarını düzenle.
-</p>
+<div id="errorNotice" class="notice">
+✅ Hata mesajları kaydedildi.
+</div>
 
 <div class="settings">
 
 <div class="setting">
 <label>Yetki Hatası</label>
-<textarea>❌ Bu komutu kullanmak için yetkiniz yok.</textarea>
+<textarea id="permission">
+❌ Bu komutu kullanmak için yetkiniz yok.
+</textarea>
 </div>
 
 <div class="setting">
 <label>Eksik Bilgi</label>
-<textarea>❌ Gerekli bilgileri eksik girdiniz.</textarea>
+<textarea id="missing">
+❌ Gerekli bilgileri eksik girdiniz.
+</textarea>
 </div>
 
 <div class="setting">
 <label>Bot Hatası</label>
-<textarea>❌ Bir hata oluştu.</textarea>
+<textarea id="boterror">
+❌ Bir hata oluştu.
+</textarea>
 </div>
 
-<div class="setting">
-<label>Cooldown</label>
-<textarea>⏳ Bu komutu tekrar kullanmadan önce bekleyin.</textarea>
-</div>
-
-<button class="save">
+<button class="save" onclick="saveErrors()">
 💾 Hata Mesajlarını Kaydet
 </button>
 
 </div>
+
 </section>
 
 
@@ -372,39 +385,27 @@ Botun hata mesajlarını düzenle.
 
 <h2>⚡ Tetikleyiciler</h2>
 
-<p class="panel-description">
-Belirli kelimelere otomatik cevaplar oluştur.
-</p>
-
 <div class="settings">
 
 <div class="setting">
 <label>Tetikleyici</label>
-<input type="text" placeholder="Örneğin: merhaba">
+<input id="triggerName" placeholder="Örneğin: merhaba">
 </div>
 
 <div class="setting">
 <label>Bot Cevabı</label>
-<textarea placeholder="Bot ne cevap versin?"></textarea>
+<textarea id="triggerResponse"
+placeholder="Bot ne cevap versin?"></textarea>
 </div>
 
-<div class="setting">
-<label>Durum</label>
-<select>
-<option>Aktif</option>
-<option>Devre Dışı</option>
-</select>
-</div>
-
-<button class="save">
-💾 Tetikleyiciyi Kaydet
+<button class="save" onclick="addTrigger()">
+➕ Tetikleyici Ekle
 </button>
 
-<button class="save delete">
-🗑️ Tetikleyiciyi Sil
-</button>
+<div id="triggerList"></div>
 
 </div>
+
 </section>
 
 
@@ -413,6 +414,146 @@ Belirli kelimelere otomatik cevaplar oluştur.
 <br>
 Discord sunucunuzu daha kolay yönetin.
 </footer>
+
+
+<script>
+
+function saveTicket(){
+
+let data={
+status:ticketStatus.value,
+role:ticketRole.value,
+category:ticketCategory.value,
+channel:ticketChannel.value,
+message:ticketMessage.value
+};
+
+localStorage.setItem(
+"ticketSettings",
+JSON.stringify(data)
+);
+
+ticketNotice.style.display="block";
+
+setTimeout(()=>{
+ticketNotice.style.display="none";
+},2000);
+
+}
+
+
+function saveErrors(){
+
+let data={
+permission:permission.value,
+missing:missing.value,
+boterror:boterror.value
+};
+
+localStorage.setItem(
+"errorSettings",
+JSON.stringify(data)
+);
+
+errorNotice.style.display="block";
+
+setTimeout(()=>{
+errorNotice.style.display="none";
+},2000);
+
+}
+
+
+function addTrigger(){
+
+let name=triggerName.value.trim();
+let response=triggerResponse.value.trim();
+
+if(!name || !response){
+
+alert("Tetikleyici ve cevap alanlarını doldur.");
+
+return;
+
+}
+
+let triggers=
+JSON.parse(
+localStorage.getItem("triggers") || "[]"
+);
+
+triggers.push({
+name:name,
+response:response
+});
+
+localStorage.setItem(
+"triggers",
+JSON.stringify(triggers)
+);
+
+triggerName.value="";
+triggerResponse.value="";
+
+showTriggers();
+
+}
+
+
+function deleteTrigger(index){
+
+let triggers=
+JSON.parse(
+localStorage.getItem("triggers") || "[]"
+);
+
+triggers.splice(index,1);
+
+localStorage.setItem(
+"triggers",
+JSON.stringify(triggers)
+);
+
+showTriggers();
+
+}
+
+
+function showTriggers(){
+
+let list=document.getElementById("triggerList");
+
+let triggers=
+JSON.parse(
+localStorage.getItem("triggers") || "[]"
+);
+
+list.innerHTML="";
+
+triggers.forEach((item,index)=>{
+
+let div=document.createElement("div");
+
+div.className="trigger";
+
+div.innerHTML=
+"<div><b>⚡ "+item.name+
+"</b><br><span style='color:#aaa'>"+
+item.response+
+"</span></div>"+
+"<button class='delete' onclick='deleteTrigger("+
+index+")'>Sil</button>";
+
+list.appendChild(div);
+
+});
+
+}
+
+
+showTriggers();
+
+</script>
 
 </body>
 </html>
